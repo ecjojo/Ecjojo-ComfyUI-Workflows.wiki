@@ -9,7 +9,7 @@ Welcome to the ComfyUI-Templates wiki!
 ## ComfyUI Template for Beginner
 
 
-## ComfyUI 101Days
+## ComfyUI 14Days
 
-> [001-010](https://github.com/ecjojo/ComfyUI-Templates/wiki/ComfyUI-101Days-(Day001%E2%80%90010))
+> [001-010](https://github.com/ecjojo/ComfyUI-Templates/wiki/ComfyUI-14Days-(Day001%E2%80%90010))
 
